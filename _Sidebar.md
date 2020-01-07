@@ -4,7 +4,10 @@
 * [linux部署](https://github.com/taoyanli0808/clover/wiki/%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B)
 * [docker部署](https://github.com/taoyanli0808/clover/wiki/%E4%BD%BF%E7%94%A8docker%E9%83%A8%E7%BD%B2)
 ## 接口文档
-* [快速上手](https://github.com/taoyanli0808/clover/wiki/%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
+* [团队(Team)](https://github.com/taoyanli0808/clover/wiki/%E5%9B%A2%E9%98%9F(Team))
+* [变量(Variable)](https://github.com/taoyanli0808/clover/wiki/%E5%8F%98%E9%87%8F(Variable))
+* [接口(Interface)](https://github.com/taoyanli0808/clover/wiki/%E6%8E%A5%E5%8F%A3(Interface))
+* [套件(Suite)](https://github.com/taoyanli0808/clover/wiki/%E5%A5%97%E4%BB%B6(Suite))
 ## 常见问题
 * [快速上手](https://github.com/taoyanli0808/clover/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 ## 加入我们
