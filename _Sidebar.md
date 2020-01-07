@@ -9,6 +9,6 @@
 * [接口(Interface)](https://github.com/taoyanli0808/clover/wiki/%E6%8E%A5%E5%8F%A3(Interface))
 * [套件(Suite)](https://github.com/taoyanli0808/clover/wiki/%E5%A5%97%E4%BB%B6(Suite))
 ## 常见问题
-* [快速上手](https://github.com/taoyanli0808/clover/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+* [常见问题](https://github.com/taoyanli0808/clover/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 ## 加入我们
-* [快速上手](https://github.com/taoyanli0808/clover/wiki/%E5%8A%A0%E5%85%A5%E6%88%91%E4%BB%AC)
+* [加入我们](https://github.com/taoyanli0808/clover/wiki/%E5%8A%A0%E5%85%A5%E6%88%91%E4%BB%AC)
