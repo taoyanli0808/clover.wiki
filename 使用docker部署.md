@@ -10,7 +10,7 @@
 > MYSQL = {  
 >     'user': 'clover',  
 >     'pswd': '52.clover',  
->     'host': '127.0.0.1',  
+>     'host': '{your mysql ip}',  
 >     'port': '3306',  
 > }  
 
